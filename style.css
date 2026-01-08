@@ -1,0 +1,50 @@
+
+/* Modern clean styles for Auto Spare Parts */
+:root{
+  --accent:#0b6efd;
+  --dark:#0f1724;
+  --muted:#6b7280;
+  --card:#ffffff;
+  --bg:#f4f6fb;
+}
+*{box-sizing:border-box}
+body{font-family:Inter,Segoe UI,Roboto,Helvetica,Arial,sans-serif;margin:0;background:var(--bg);color:var(--dark);line-height:1.4}
+.header{background:linear-gradient(90deg,#071b2f, #0b3b5a);color:white;padding:18px 24px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.header .brand{display:flex;align-items:center;gap:12px}
+.brand img{height:44px;width:44px;border-radius:6px;object-fit:cover;background:white;padding:6px}
+.brand h1{font-size:20px;margin:0}
+.main-nav a{color:rgba(255,255,255,0.9);text-decoration:none;margin-right:18px;font-weight:600}
+.container{max-width:1100px;margin:28px auto;padding:0 16px}
+.hero{display:flex;gap:24px;align-items:center;background:linear-gradient(180deg,rgba(11,110,237,0.08),transparent);padding:28px;border-radius:12px}
+.hero .left{flex:1}
+.hero h2{margin:0 0 8px;font-size:28px}
+.hero p{margin:0 0 16px;color:var(--muted)}
+.hero .cta{display:inline-block;padding:10px 16px;background:var(--accent);color:white;border-radius:8px;text-decoration:none;font-weight:700}
+.hero .right{width:420px}
+.hero .right img{width:100%;border-radius:10px;box-shadow:0 8px 30px rgba(11,110,237,0.12)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:20px}
+.card{background:var(--card);border-radius:10px;padding:12px;box-shadow:0 6px 18px rgba(15,23,36,0.06);display:flex;flex-direction:column;gap:8px;overflow:hidden}
+.card img{width:100%;height:140px;object-fit:cover;border-radius:8px}
+.card h3{margin:0;font-size:16px}
+.card p{margin:0;color:var(--muted);font-size:14px}
+.card .price{font-weight:800;color:var(--accent);margin-top:6px}
+
+.categories{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+.cat-card{flex:0 0 160px;background:white;padding:10px;border-radius:10px;text-align:center;box-shadow:0 6px 18px rgba(15,23,36,0.04)}
+.cat-card img{width:100%;height:90px;object-fit:cover;border-radius:8px}
+.cat-card strong{display:block;margin-top:8px}
+
+.searchbar{display:flex;gap:8px;margin-top:12px}
+.searchbar input{flex:1;padding:10px;border-radius:8px;border:1px solid #e6e9ef}
+.searchbar button{padding:10px 14px;border-radius:8px;border:0;background:var(--accent);color:white;font-weight:700}
+
+.footer{margin-top:40px;padding:24px;background:#fff;border-top:1px solid #eef2f6;border-radius:10px}
+.footer p{margin:0;color:var(--muted)}
+
+/* responsive */
+@media (max-width:720px){
+  .hero{flex-direction:column}
+  .hero .right{width:100%}
+  .brand h1{font-size:16px}
+}
